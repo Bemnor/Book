@@ -31,3 +31,4 @@ C:\Users\Bemor\Desktop\Code\ASP.NET\Book\api\obj\Debug\net9.0\api.pdb
 C:\Users\Bemor\Desktop\Code\ASP.NET\Book\api\obj\Debug\net9.0\api.genruntimeconfig.cache
 C:\Users\Bemor\Desktop\Code\ASP.NET\Book\api\obj\Debug\net9.0\ref\api.dll
 C:\Users\Bemor\Desktop\Code\ASP.NET\Book\api\bin\Debug\net9.0\Data\bookstore.xml
+C:\Users\Bemor\Desktop\Code\ASP.NET\Book\api\obj\Debug\net9.0\api.sourcelink.json
